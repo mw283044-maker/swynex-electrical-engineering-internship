@@ -1,0 +1,5 @@
+case,vin_v,r1_ohm,r2_ohm,load_ohm,note
+P1,12,,,100,SYNTHETIC example - simple resistive load
+P2,5,10000,10000,,SYNTHETIC example - equal divider
+P3,9,1000,2000,,SYNTHETIC example - unequal divider
+P4,24,,,10,SYNTHETIC boundary - max voltage/min load

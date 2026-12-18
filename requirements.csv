@@ -1,0 +1,11 @@
+ID,Category,Requirement,Specification,Unit,Verification,Priority
+REQ-01,Functional,Supply voltage,Simulation shall support DC supply inputs from 3.3 V to 24 V,V,Input range check,Must
+REQ-02,Functional,Load resistance,Load resistance shall be configurable from 10 ohm to 100 kohm,ohm,Boundary test,Must
+REQ-03,Functional,Current calculation,Current shall be calculated using I = V / R for resistive DC loads,A,Ohm law validation,Must
+REQ-04,Functional,Power calculation,Power shall be calculated using P = V x I and checked against component rating,W,Power validation,Must
+REQ-05,Functional,Voltage divider,Two-resistor divider output shall use Vout = Vin x R2/(R1+R2),V,Divider validation,Must
+REQ-06,Units,SI units,"All quantities shall use SI units: V, A, ohm, W, Hz, s; prefixes m/k shall be shown explicitly",SI,Unit review,Must
+REQ-07,Accuracy,Numerical tolerance,Calculated results shall agree with hand calculation within 1 percent for ideal components,%,Validation cases,Must
+REQ-08,Safety,Educational limit,Simulation is educational only; values above 24 V DC shall be flagged out of scope,V,Limit test,Must
+REQ-09,Documentation,Assumptions,"Ideal wires, ideal supply, constant resistance, room-temperature operation shall be documented",-,README review,Must
+REQ-10,Reproducibility,Workflow,"Input file, formulas, outputs and validation evidence shall be saved together",-,File check,Must

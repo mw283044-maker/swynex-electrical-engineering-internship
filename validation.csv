@@ -1,0 +1,5 @@
+ID,Case,Input,Expected,Observed / Evidence,Result
+V1,Ohm law load,"Vin=12 V, R=100 ohm","I=0.12 A, P=1.44 W","I=12/100=0.12 A, P=12x0.12=1.44 W",Pass
+V2,Equal voltage divider,"Vin=5 V, R1=R2=10 kohm",Vout=2.50 V,Vout=5x10000/20000=2.50 V,Pass
+V3,Unequal voltage divider,"Vin=9 V, R1=1 kohm, R2=2 kohm",Vout=6.00 V,Vout=9x2000/3000=6.00 V,Pass
+V4,Boundary check,"Vin=24 V, R=10 ohm","I=2.40 A, P=57.6 W, flag high power","I=24/10=2.40 A, P=24x2.40=57.6 W",Pass - warning required
