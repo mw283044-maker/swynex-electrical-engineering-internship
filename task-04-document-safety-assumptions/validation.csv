@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,All supplied voltages within limit,3-12V <=24V,True,PASS,safety_check.py output
+T02,Mains claim check,No mains safety claim,Document prohibits mains claims,PASS,safety_assumptions.md
+T03,Physical build claim,No physical testing claimed,Simulation only stated,PASS,safety_assumptions.md
+T04,Positive resistance all cases,True,True,PASS,safety_check.py
