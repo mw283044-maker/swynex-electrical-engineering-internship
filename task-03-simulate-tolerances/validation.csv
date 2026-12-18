@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,CASE-0001 nominal,Vload=2.4877V P=0.007904W,Vload=2.4877V P=0.007904W,PASS,tolerance-results.csv
+T02,CASE-0001 tolerance ±2%,R 466.48-485.52 Vload 2.4690-2.5066,Matches,PASS,tolerance-results.csv
+T03,Range order all 24,min <= nominal <= max,True all cases,PASS,tolerance_analysis.py
+T04,Power computed,P=Vload*I positive,True all cases,PASS,tolerance-results.csv
