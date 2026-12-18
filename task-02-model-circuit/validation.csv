@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input CASE-0001: 4V R=476 RL=783,I=0.003177A Vload=2.4877V,I=0.003177A Vload=2.4877V,PASS,simulation-results.csv CASE-0001
+T02,Normal input CASE-0023: 12V R=437 RL=469,I=0.013245A Vload=6.2119V,I=0.013245A Vload=6.2119V,PASS,simulation-results.csv CASE-0023
+T03,Missing or empty input,ValueError: missing input,ValueError raised by simulate(),PASS,circuit_model.py input check
+T04,Constraint violation 30V > 24V limit,ValueError: voltage outside 0-24V,ValueError raised by simulate(),PASS,circuit_model.py range check
+T05,KVL check all 24 cases,VR+Vload = Vs,Matches within rounding for all 24,PASS,simulation-results.csv

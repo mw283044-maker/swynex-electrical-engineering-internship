@@ -1,0 +1,6 @@
+* SWYNEX Task 02 ideal resistor network (educational simulated)
+Vs in 0 DC {voltage_v}
+R1 in out {resistance_ohm}
+RL out 0 {load_ohm}
+.op
+.end
